@@ -1,0 +1,6 @@
+.env
+*.pem
+*.tfstate
+*.tfstate.backup
+.terraform/
+target/
